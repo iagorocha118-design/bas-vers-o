@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-Basket Pace Sniper V17 Premium Real</title>
+<style>
+:root{--green:#22ffad;--cyan:#35c8ff;--yellow:#ffd166;--muted:#aab7ff;--line:rgba(120,190,255,.18)}
+*{box-sizing:border-box}
+body{margin:0;color:#fff;font-family:Arial;background:radial-gradient(circle at 10% 0,rgba(139,92,246,.45),transparent 30%),radial-gradient(circle at 95% 15%,rgba(53,200,255,.25),transparent 30%),linear-gradient(135deg,#03040b,#071024 60%,#03040b)}
+body:before{content:"";position:fixed;inset:0;background-image:linear-gradient(90deg,transparent 48%,rgba(255,255,255,.08) 50%,transparent 52%),linear-gradient(0deg,transparent 48%,rgba(255,255,255,.06) 50%,transparent 52%);background-size:80px 80px;pointer-events:none}
+.wrap{position:relative;padding:24px;max-width:1580px;margin:auto}
+.top{display:flex;justify-content:space-between;gap:22px;align-items:flex-start;margin-bottom:24px}
+.brand{letter-spacing:8px;color:var(--green);font-weight:900;font-size:13px;margin-bottom:16px}
+h1{font-size:clamp(40px,6vw,76px);line-height:.95;margin:0;background:linear-gradient(90deg,#fff,#8fffe0,#35c8ff);-webkit-background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:19px;margin-top:16px}
+.box,.game,.empty{background:rgba(255,255,255,.055);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:28px;padding:22px;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.status{min-width:320px}
+.dot{display:inline-block;width:14px;height:14px;border-radius:50%;background:#ff4f7b;margin-right:10px}.dot.ok{background:var(--green);box-shadow:0 0 25px var(--green)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.stat{background:rgba(0,0,0,.35);border-radius:18px;padding:14px}.stat span{display:block;color:var(--muted);font-size:12px}.stat b{font-size:28px}
+.grid{display:grid;grid-template-columns:385px 1fr;gap:26px}
+label{display:block;color:var(--muted);margin:12px 0 8px;font-size:14px}
+input,textarea{width:100%;background:rgba(0,0,0,.36);color:#fff;border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:13px}
+textarea{height:82px;font-family:monospace;font-size:12px}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{border:0;border-radius:18px;padding:14px 18px;font-weight:900;color:#03120d;background:linear-gradient(135deg,var(--cyan),var(--green));cursor:pointer;width:100%}
+.note{border:1px solid rgba(139,92,246,.45);background:rgba(33,25,66,.58);border-radius:18px;padding:15px;margin:18px 0;color:#e6eaff}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.tab{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.10);border-radius:999px;padding:12px 18px;font-weight:900;cursor:pointer;color:#dce2ff}.tab.active{background:linear-gradient(135deg,var(--cyan),var(--green));color:#03120d}
+.game{margin-bottom:16px}.game.hot{border-color:rgba(34,255,173,.65)}.game.watch{border-color:rgba(255,209,102,.55)}
+.gameTop{display:flex;justify-content:space-between;gap:16px}.teams{font-size:24px;font-weight:950}.meta{color:var(--muted);margin-top:8px;font-size:14px}
+.badge{border-radius:999px;padding:10px 14px;font-weight:950;white-space:nowrap}.badge.green{background:rgba(34,255,173,.13);color:#7dffd0;border:1px solid rgba(34,255,173,.5)}.badge.yellow{background:rgba(255,209,102,.13);color:#ffe09a;border:1px solid rgba(255,209,102,.5)}
+.metrics{display:grid;grid-template-columns:repeat(6,minmax(105px,1fr));gap:10px;margin-top:18px}.metric{background:rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:14px}.metric span{display:block;color:var(--muted);font-size:12px}.metric b{font-size:22px}
+.reason{margin-top:14px;color:#dce2ff;line-height:1.45}.debug{white-space:pre-wrap;font-family:monospace;font-size:12px;background:rgba(0,0,0,.40);border-radius:16px;padding:12px;color:#aab7ff;max-height:240px;overflow:auto;margin-top:14px}
+
+body:after{
+  content:"🏀";
+  position:fixed;
+  right:-80px;
+  bottom:-120px;
+  font-size:340px;
+  opacity:.08;
+  filter:drop-shadow(0 0 35px rgba(255,138,31,.45));
+  pointer-events:none;
+  transform:rotate(-18deg);
+}
+.wrap:before{
+  content:"";
+  position:fixed;
+  left:50%;
+  top:0;
+  width:2px;
+  height:100vh;
+  background:rgba(255,255,255,.08);
+  pointer-events:none;
+}
+.wrap:after{
+  content:"";
+  position:fixed;
+  left:50%;
+  top:50%;
+  width:390px;
+  height:390px;
+  border:3px solid rgba(255,255,255,.08);
+  border-radius:50%;
+  transform:translate(-50%,-50%);
+  pointer-events:none;
+}
+
+@media(max-width:950px){.grid{grid-template-columns:1fr}.top{display:block}.status{margin:18px 0}.metrics{grid-template-columns:repeat(2,1fr)}.gameTop{display:block}.badge{display:inline-block;margin-top:12px}}
+</style></head>
+<body><div class="wrap">
+<div class="top"><div><div class="brand">E-BASKET SNIPER V23 ALERTA FINAL</div><h1>🏀 PACE EDGE PRO</h1><div class="sub">Versão final com anti-duplicado, alerta sonoro e sinal claro de entrada.</div></div><div class="box status"><b><span id="dot" class="dot"></span><span id="statusText">Conectando...</span></b><div id="clock" style="color:var(--muted);margin-top:8px">--:--:--</div><div class="stats"><div class="stat"><span>Cards reais</span><b id="realCount">0</b></div><div class="stat"><span>Sinais</span><b id="signalCount">0</b></div></div></div></div>
+<div class="grid"><aside class="box"><h2>Scanner</h2><label>Endpoint local</label><input id="endpoint" value="/api/superbet"><label>Feed Superbet V3</label><textarea id="feedUrl">https://production-superbet-offer-br.freetls.fastly.net/v3/subscription/pt-BR/live</textarea><button id="saveBtn">ATUALIZAR SCANNER</button><button id="soundBtn" style="margin-top:10px;background:linear-gradient(135deg,#ff8a1f,#ffd166)">🔊 ATIVAR ALERTA SONORO</button><div class="note"><b>V23 Alerta Final:</b> tela principal só mostra cards que encaixam no filtro. Jogos sem edge ficam ocultos.</div><h3>Pré-Live</h3><label>Projeção total mínima</label><input id="preTotalMin" value="125"><div class="row"><div><label>Casa mín.</label><input id="preHomeMin" value="56"></div><div><label>Fora mín.</label><input id="preAwayMin" value="56"></div></div><label>Início em até minutos</label><input id="startMaxMin" value="15"><h3>⚡ Live Edge</h3><div class="row"><div><label>Odd mín.</label><input id="oddMin" value="1.55"></div><div><label>Odd máx.</label><input id="oddMax" value="1.89"></div></div><label>Linha máxima do time</label><input id="lineMax" value="56.5"><label>Edge mínimo</label><input id="edgeMin" value="8"><label>Q1 mínimo desejado</label><input id="q1Min" value="5"><h3>Velocidade</h3><label>Atualizar a cada segundos</label><input id="refreshSec" value="4"></aside>
+<main><div class="tabs"><span class="tab active" data-tab="pre">🔥 Pré-Jogos Quentes</span><span class="tab" data-tab="live">⚡ Live Edge</span><span class="tab" data-tab="all">🏀 Todos Reais</span></div><div id="list" class="empty"><h2>Carregando feed real...</h2><p style="color:var(--muted)">Buscando jogos da Superbet.</p></div></main></div></div>
+<script>
+const $=id=>document.getElementById(id);let timer=null,lastData=null,currentTab='pre';$('feedUrl').value=localStorage.getItem('pace_feed_url_v23')||$('feedUrl').value;
+function tickClock(){$('clock').textContent=new Date().toLocaleTimeString('pt-BR')}setInterval(tickClock,1000);tickClock();
+function norm(v){return Number(String(v??'').replace(',','.'))||0}function hasNum(v){return v!==null&&v!==undefined&&v!==''&&!Number.isNaN(Number(String(v).replace(',','.')))}function esc(s){return String(s??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}function setStatus(ok,msg){$('dot').className=ok?'dot ok':'dot';$('statusText').textContent=msg}
+function liveSignal(g){const oddMin=norm($('oddMin').value),oddMax=norm($('oddMax').value),lineMax=norm($('lineMax').value),edgeMin=norm($('edgeMin').value),q1Min=norm($('q1Min').value);const odd=hasNum(g.teamTotalOdd)?norm(g.teamTotalOdd):null,line=hasNum(g.teamTotalLine)?norm(g.teamTotalLine):null,q1=hasNum(g.homeQ1)?norm(g.homeQ1):null,hs=hasNum(g.homeScore)?norm(g.homeScore):null,as=hasNum(g.awayScore)?norm(g.awayScore):null;let projection=hasNum(g.homeProjection)?norm(g.homeProjection):null;if(!projection&&hs!==null&&hs>0)projection=Math.round(hs*2.4);if(!projection&&q1!==null&&q1>0)projection=Math.round(q1*4);const edge=(projection!==null&&line!==null&&line>0)?+(projection-line).toFixed(1):null;let score=35,reasons=[];if(odd!==null&&odd>=oddMin&&odd<=oddMax){score+=25;reasons.push(`Odd ${odd.toFixed(2)} dentro da faixa ${oddMin}-${oddMax}.`)}if(line!==null&&line>0&&line<=lineMax){score+=20;reasons.push(`Linha ${line} ainda aceitável/atrasada.`)}if(edge!==null&&edge>=edgeMin){score+=30;reasons.push(`Edge +${edge}: projeção acima da linha.`)}if(q1!==null&&q1>=q1Min){score+=15;reasons.push(`Q1 do time com ${q1}+ pontos.`)}if(hs!==null&&as!==null&&(hs+as)>=18){score+=10;reasons.push('Total do jogo indica ritmo bom.')}const show=(odd!==null&&odd>=oddMin&&odd<=oddMax)&&(edge!==null&&edge>=edgeMin||q1!==null&&q1>=q1Min&&line!==null&&line<=lineMax);return{...g,kind:'live',odd,line,projection,edge,score:Math.min(100,score),show,reasons}}
+function preSignal(g){const totalMin=norm($('preTotalMin').value),homeMin=norm($('preHomeMin').value),awayMin=norm($('preAwayMin').value),maxMin=norm($('startMaxMin').value);const total=hasNum(g.totalProjection)?norm(g.totalProjection):null,home=hasNum(g.homeProjection)?norm(g.homeProjection):null,away=hasNum(g.awayProjection)?norm(g.awayProjection):null,start=hasNum(g.startsInMin)?norm(g.startsInMin):null,lineTotal=hasNum(g.totalLine)?norm(g.totalLine):null;let score=30,reasons=[];if(total!==null&&total>=totalMin){score+=30;reasons.push(`Projeção total ${total}+ encaixa no 125+.`)}if(home!==null&&home>=homeMin){score+=20;reasons.push(`Casa projetada ${home}+.`)}if(away!==null&&away>=awayMin){score+=20;reasons.push(`Fora projetada ${away}+.`)}if(start!==null&&start<=maxMin){score+=15;reasons.push(`Começa em ${start} min.`)}if(lineTotal!==null&&total!==null&&total-lineTotal>=8){score+=15;reasons.push(`Total com edge +${(total-lineTotal).toFixed(1)}.`)}const show=(total!==null&&total>=totalMin&&home!==null&&home>=homeMin&&away!==null&&away>=awayMin)||(score>=75&&start!==null&&start<=maxMin);return{...g,kind:'pre',total,homeProj:home,awayProj:away,start,lineTotal,score:Math.min(100,score),show,reasons}}
+
+let soundEnabled=false;
+let alertedIds=new Set(JSON.parse(localStorage.getItem('alerted_v23')||'[]'));
+function beep(){
+  if(!soundEnabled) return;
+  try{
+    const ctx=new (window.AudioContext||window.webkitAudioContext)();
+    const o=ctx.createOscillator(), g=ctx.createGain();
+    o.type='sine'; o.frequency.value=880;
+    g.gain.setValueAtTime(0.0001,ctx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.28,ctx.currentTime+0.03);
+    g.gain.exponentialRampToValueAtTime(0.0001,ctx.currentTime+0.45);
+    o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime+0.5);
+  }catch(e){}
+}
+function normTeam(s){return String(s||'').toLowerCase().replace(/\([^)]*\)/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
+function gameKey(g){return normTeam(g.home)+' x '+normTeam(g.away)}
+function dedupeGames(arr){
+  const map=new Map();
+  for(const g of arr){
+    const k=gameKey(g);
+    const current=map.get(k);
+    if(!current || (g.score||0)>(current.score||0) || ((g.odd?1:0)+(g.line?1:0))>((current.odd?1:0)+(current.line?1:0))) map.set(k,g);
+  }
+  return [...map.values()];
+}
+function entryLabel(g){
+  if(g.score>=75 && g.odd && g.line) return ['🚨 ENTRADA', 'elite', 'bElite'];
+  if(g.score>=58) return ['🔥 QUASE ENTRADA', 'almost', 'bAlmost'];
+  return ['👀 OBSERVAR', 'watch', 'bWatch'];
+}
+
+async function load(){try{const u=$('feedUrl').value.trim();localStorage.setItem('pace_feed_url_v23',u);const r=await fetch(($('endpoint').value||'/api/superbet')+'?url='+encodeURIComponent(u)+'&t='+Date.now());const txt=await r.text();let data;try{data=JSON.parse(txt)}catch(e){throw new Error('API não retornou JSON: '+txt.slice(0,120))}lastData=data;if(!r.ok||data.connected===false)throw new Error(data.error||'Erro no conector');setStatus(!!data.connected,data.connected?'Superbet conectada':'Superbet não conectada');$('realCount').textContent=(data.games||[]).length;render(data)}catch(e){setStatus(false,'Superbet não conectada');$('list').className='empty';$('list').innerHTML=`<h2>Erro</h2><p style="color:var(--muted)">${esc(e.message)}</p>`}}
+function render(data){const source=data.games||[];let cards;if(currentTab==='pre')cards=source.map(preSignal).filter(g=>g.show).sort((a,b)=>b.score-a.score);else if(currentTab==='live')cards=source.map(liveSignal).filter(g=>g.show).sort((a,b)=>b.score-a.score);else cards=source.filter(g=>g.home&&g.away&&g.home!=='Evento Superbet'&&g.away!=='Aguardando nome').map(g=>({...g,score:0}));$('signalCount').textContent=cards.length;const list=$('list');if(!cards.length){list.className='empty';list.innerHTML=`<h2>${currentTab==='pre'?'Nenhum jogo elite agora':currentTab==='live'?'Nenhuma entrada elite agora':'Nenhum card real'}</h2><p style="color:var(--muted)">Conectado. Se zerar, veja a aba 🏀 Todos Reais ou reduza os filtros no painel.</p><div class="debug">${esc(JSON.stringify({recebidos:source.length,debug:data.debug},null,2))}</div>`;return}list.className='';list.innerHTML=cards.map(g=>currentTab==='pre'?preCard(g):currentTab==='live'?liveCard(g):rawCard(g)).join('')}
+function preCard(g){return `<div class="game ${g.score>=76?'hot':'watch'}"><div class="gameTop"><div><div class="teams">${esc(g.home)} x ${esc(g.away)}</div><div class="meta">${esc(g.competition||'Superbet')} • ${esc(g.status||g.period||'Pré-live')} • ID ${esc(g.id||'-')}</div></div><div class="badge ${g.score>=76?'green':'yellow'}">${g.score>=76?'PRÉ-JOGO QUENTE':'OBSERVAR'} ${g.score}/100</div></div><div class="metrics"><div class="metric"><span>Total proj.</span><b>${g.total??'-'}</b></div><div class="metric"><span>Casa proj.</span><b>${g.homeProj??'-'}</b></div><div class="metric"><span>Fora proj.</span><b>${g.awayProj??'-'}</b></div><div class="metric"><span>Começa</span><b>${g.start!==null?g.start+'m':'-'}</b></div><div class="metric"><span>Linha total</span><b>${g.lineTotal??'-'}</b></div><div class="metric"><span>Mercado</span><b>${bestMarket(g)}</b></div></div><div class="reason">${g.reasons.map(esc).join('<br>')}</div></div>`}
+function liveCard(g){return `<div class="game ${g.score>=70?'hot':'watch'}"><div class="gameTop"><div><div class="teams">${esc(g.home)} x ${esc(g.away)}</div><div class="meta">${esc(g.competition||'Superbet')} • ${esc(g.period||'Ao vivo')} • ID ${esc(g.id||'-')}</div></div><div class="badge ${g.score>=70?'green':'yellow'}">${g.score>=70?'ENTRADA FORTE':'OBSERVAR'} ${g.score}/100</div></div><div class="metrics"><div class="metric"><span>Odd</span><b>${g.odd??'-'}</b></div><div class="metric"><span>Linha time</span><b>${g.line??'-'}</b></div><div class="metric"><span>Projeção</span><b>${g.projection??'-'}</b></div><div class="metric"><span>Edge</span><b>${g.edge!==null?'+'+g.edge:'-'}</b></div><div class="metric"><span>Casa Q1</span><b>${g.homeQ1??'-'}</b></div><div class="metric"><span>Placar</span><b>${g.homeScore??'-'}-${g.awayScore??'-'}</b></div></div><div class="reason">${g.reasons.map(esc).join('<br>')}</div></div>`}
+function rawCard(g){return `<div class="game watch"><div class="gameTop"><div><div class="teams">${esc(g.home)} x ${esc(g.away)}</div><div class="meta">${esc(g.competition||'Superbet')} • ${esc(g.period||'Ao vivo')} • ID ${esc(g.id||'-')}</div></div><div class="badge yellow">REAL</div></div><div class="metrics"><div class="metric"><span>Odd</span><b>${g.teamTotalOdd??'-'}</b></div><div class="metric"><span>Linha</span><b>${g.teamTotalLine??'-'}</b></div><div class="metric"><span>Total proj.</span><b>${g.totalProjection??'-'}</b></div><div class="metric"><span>Casa proj.</span><b>${g.homeProjection??'-'}</b></div><div class="metric"><span>Fora proj.</span><b>${g.awayProjection??'-'}</b></div><div class="metric"><span>Placar</span><b>${g.homeScore??'-'}-${g.awayScore??'-'}</b></div></div></div>`}
+function bestMarket(g){if(g.homeProj!==null&&g.homeProj>=norm($('preHomeMin').value))return'Casa +56';if(g.awayProj!==null&&g.awayProj>=norm($('preAwayMin').value))return'Fora +56';return'Jogo +125'}
+document.querySelectorAll('[data-tab]').forEach(t=>t.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.remove('active'));t.classList.add('active');currentTab=t.dataset.tab;if(lastData)render(lastData)});$('saveBtn').onclick=()=>{setup();load()};$('soundBtn').onclick=()=>{soundEnabled=true;beep();$('soundBtn').textContent='🔊 ALERTA ATIVO';};function setup(){clearInterval(timer);timer=setInterval(load,Math.max(3,norm($('refreshSec').value)||4)*1000)}setup();load();
+</script></body></html>

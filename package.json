@@ -1,0 +1,7 @@
+{
+  "name": "ebasket-sniper-v23-alerta-final",
+  "private": true,
+  "scripts": {
+    "build": "echo ready"
+  }
+}
